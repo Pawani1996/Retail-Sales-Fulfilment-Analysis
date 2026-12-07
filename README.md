@@ -1,6 +1,6 @@
 # Retail-Sales-Fulfilment-Analysis
 An interactive Power BI dashboard analyzing retail sales performance and order fulfilment. This project explores sales trends, regional performance, customer activity, and fulfilment efficiency using data visualization and business intelligence techniques.
-# 📊 Retail Sales and Order Fulfilment Analysis
+#  Retail Sales and Order Fulfilment Analysis
 
 ## 1. Project Overview
 
