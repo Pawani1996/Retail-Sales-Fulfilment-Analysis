@@ -53,7 +53,8 @@ These findings highlight areas that management could investigate further.
 
 ## 7. Dashboard Preview
 
-Add a screenshot of the completed Power BI dashboard here.
+<img width="639" height="368" alt="image" src="https://github.com/user-attachments/assets/06250039-7ca4-4c5f-8b8d-39ef7fee8df0" />
+
 
 ## 8. Project Files
 
